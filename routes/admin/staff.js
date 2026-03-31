@@ -1,0 +1,13 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const saveCtrl = require('../../controllers/admin/staff/save');
+const getoneCtrl = require('../../controllers/admin/staff/getone');
+const listCtrl = require('../../controllers/admin/staff/list');
+const changeCtrl = require('../../controllers/admin/staff/change');
+router.post('/list',helper.authenticateToken,listCtrl.withOutPagination);
+router.post('/',helper.authenticateToken,listCtrl.withPagination);
+router.post('/save',helper.authenticateToken,saveCtrl.saveadmin);
+router.post('/getone',helper.authenticateToken,getoneCtrl.getOneadmin);
+router.post('/change',helper.authenticateToken,changeCtrl.changeadminStatus);
+module.exports = router;

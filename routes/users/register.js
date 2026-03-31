@@ -1,0 +1,17 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const multer = require('../../utilities/multer');
+const registerCtrl = require('../../controllers/users/register/save');
+const verificationCtrl = require('../../controllers/users/register/verification');
+const setpinCtrl = require('../../controllers/users/register/setpin');
+const uploadprofileCtrl = require('../../controllers/users/register/upload');
+const resendotpCtrl = require('../../controllers/users/register/resendotp');
+const socialmediaregisterCtrl = require('../../controllers/users/register/socialmediaregister');
+router.post('/', registerCtrl.saveUser);
+router.post('/verification', verificationCtrl.otpverification);
+router.post('/setpin', setpinCtrl.setpin);
+router.post('/resendotp', resendotpCtrl.resendotp);
+router.post('/profile', multer.memoryUpload.single('profile'), uploadprofileCtrl.uploadprofile);
+router.post('/socialmedia', helper.checkipcountry, socialmediaregisterCtrl.saveUser);
+module.exports = router;

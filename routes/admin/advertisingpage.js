@@ -1,0 +1,13 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const saveCtrl = require('../../controllers/admin/advertisingpage/save');
+const getoneCtrl = require('../../controllers/admin/advertisingpage/getone');
+const listCtrl = require('../../controllers/admin/advertisingpage/list');
+const changeCtrl = require('../../controllers/admin/advertisingpage/change');
+router.get('/',helper.authenticateToken,listCtrl.withOutPagination);
+router.post('/',helper.authenticateToken,listCtrl.withPagination);
+router.post('/save',helper.authenticateToken,saveCtrl.saveCtrl);
+router.post('/getone',helper.authenticateToken,getoneCtrl.getoneadvertisingpage);
+router.post('/change',helper.authenticateToken,changeCtrl.changeadvertisingpage);
+module.exports = router;

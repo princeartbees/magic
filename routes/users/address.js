@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const saveCtrl = require('../../controllers/users/address/save');
+const listCtrl = require('../../controllers/users/address/list');
+const deleteCtrl = require('../../controllers/users/address/delete');
+const selectCtrl = require('../../controllers/users/address/select');
+router.post('/',helper.authenticateToken,listCtrl.withPagination);
+router.post('/save',helper.authenticateToken,saveCtrl.save);
+router.post('/delete',helper.authenticateToken,deleteCtrl.deleteAddress);
+router.post('/select',helper.authenticateToken,selectCtrl.selectAddress);
+module.exports = router;

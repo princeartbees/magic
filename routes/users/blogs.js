@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const listCtrl = require('../../controllers/users/blogs/list');
+const getoneCtrl = require('../../controllers/users/blogs/getone');
+const likedislikeCtrl = require('../../controllers/users/blogs/like');
+router.post('/list', helper.authenticateToken, listCtrl.withOutPagination);
+router.post('/', helper.authenticateToken,listCtrl.withPagination);
+router.post('/getone', helper.authenticateToken,getoneCtrl.getoneBlog);
+router.post('/like', helper.authenticateToken, likedislikeCtrl.likestories);
+module.exports = router;

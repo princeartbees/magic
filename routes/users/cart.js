@@ -1,0 +1,13 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const cartCtrl = require('../../controllers/users/cart/save');
+const listCtrl = require('../../controllers/users/cart/list');
+const editCtrl = require('../../controllers/users/cart/edit');
+const removeCtrl = require('../../controllers/users/cart/remove');
+router.post('/',helper.authenticateToken, listCtrl.withPagination);
+router.post('/save',helper.authenticateToken, cartCtrl.cartSave);
+router.post('/multisave',helper.authenticateToken, cartCtrl.cartmultiSave);
+router.post('/edit',helper.authenticateToken, editCtrl.editcart);
+router.post('/remove',helper.authenticateToken, removeCtrl.removecart);
+module.exports = router;

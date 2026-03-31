@@ -1,0 +1,168 @@
+[
+  {
+    _id: new ObjectId('65e1085d934bfe34f038ad52'),
+    email: 'swz.uday@gmail.com',
+    password: 'U2FsdGVkX18auDcHCmmoCij32mZ+0VP6QeWFj4g26LxsjmVxMy3qC254sk9LdzkfdT7bxJer42wS5UxHdmif3blwTLGEnTtToXN9PsxtoI0JR1FvYqXfuxCBUWFMkRaOUKz1nAWDB1FAeNg8llgHt1F+CzU/v5CwWgcYc6p4xO0hZUEsBRSsOvLOtEuZ/lfR',
+    createBy: null,
+    updateBy: null,
+    status: true,
+    name: 'MagicCareAdmin'
+  },
+  {
+    _id: new ObjectId('668e60d6b291d22218f2e36f'),
+    name: 'Magiccare',
+    email: 'uday.magespider@gmail.com',
+    password: 'U2FsdGVkX18gxao6OqWiSAOdSoIcRZrRNZFntFuHM6nHL3hdG13y63S5kmXsLHddDaWTDD5wS0qa//YzrZIWA82gy0lpWPZIf/yM1RrEvG2Y/mR5QREH/V1jMW/FxlbmUf2Q9Or0JsQY3WHYdMLAb/vlns7oHd//7Ar+CO5rsnawi29slZ2DLFrs9YUBXbW0',
+    _id: new ObjectId('668e60d6b291d22218f2e36f'),
+    name: 'Magiccare',
+    email: 'uday.magespider@gmail.com',
+    password: 'U2FsdGVkX18gxao6OqWiSAOdSoIcRZrRNZFntFuHM6nHL3hdG13y63S5kmXsLHddDaWTDD5wS0qa//YzrZIWA82gy0lpWPZIf/yM1RrEvG2Y/mR5QREH/V1jMW/FxlbmUf2Q9Or0JsQY3WHYdMLAb/vlns7oHd//7Ar+CO5rsnawi29slZ2DLFrs9YUBXbW0',
+    status: true,
+    createdBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    updatedBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    createdAt: 2024-07-10T10:22:14.824Z,
+    updatedAt: 2025-12-07T16:31:41.840Z,
+    __v: 0
+  },
+  {
+    _id: new ObjectId('693a8de7779edae5adc646e9'),
+    name: 'Sahil ',
+    email: 'magicsadmin55@gmail.com',
+    password: 'U2FsdGVkX18nEdrz5oWEXAbw0d7xXI3AqzxgvbKeAOM/svQGFR78kzCjrxthT7Lh94Xz4pmCp2clpGokTgFEZr4Sdps6JVU2wdlZCLjN7PG98g1dTYKij/8uAzcle//v9e2mUFkpOjHRPQUhxdSWauv9OwlkXlULJDFlcim8hiJ6yBslwaKvp9N2JT7a62K/',
+    status: true,
+    createdBy: new ObjectId('668e60d6b291d22218f2e36f'),
+    _id: new ObjectId('668e60d6b291d22218f2e36f'),
+    name: 'Magiccare',
+    email: 'uday.magespider@gmail.com',
+    password: 'U2FsdGVkX18gxao6OqWiSAOdSoIcRZrRNZFntFuHM6nHL3hdG13y63S5kmXsLHddDaWTDD5wS0qa//YzrZIWA82gy0lpWPZIf/yM1RrEvG2Y/mR5QREH/V1jMW/FxlbmUf2Q9Or0JsQY3WHYdMLAb/vlns7oHd//7Ar+CO5rsnawi29slZ2DLFrs9YUBXbW0',
+    status: true,
+    createdBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    updatedBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    createdAt: 2024-07-10T10:22:14.824Z,
+    updatedAt: 2025-12-07T16:31:41.840Z,
+    __v: 0
+  },
+  {
+    _id: new ObjectId('693a8de7779edae5adc646e9'),
+    name: 'Sahil ',
+    email: 'magicsadmin55@gmail.com',
+    password: 'U2FsdGVkX18nEdrz5oWEXAbw0d7xXI3AqzxgvbKeAOM/svQGFR78kzCjrxthT7Lh94Xz4pmCp2clpGokTgFEZr4Sdps6JVU2wdlZCLjN7PG98g1dTYKij/8uAzcle//v9e2mUFkpOjHRPQUhxdSWauv9OwlkXlULJDFlcim8hiJ6yBslwaKvp9N2JT7a62K/',
+    status: true,
+    _id: new ObjectId('668e60d6b291d22218f2e36f'),
+    name: 'Magiccare',
+    email: 'uday.magespider@gmail.com',
+    password: 'U2FsdGVkX18gxao6OqWiSAOdSoIcRZrRNZFntFuHM6nHL3hdG13y63S5kmXsLHddDaWTDD5wS0qa//YzrZIWA82gy0lpWPZIf/yM1RrEvG2Y/mR5QREH/V1jMW/FxlbmUf2Q9Or0JsQY3WHYdMLAb/vlns7oHd//7Ar+CO5rsnawi29slZ2DLFrs9YUBXbW0',
+    status: true,
+    createdBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    updatedBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    createdAt: 2024-07-10T10:22:14.824Z,
+    updatedAt: 2025-12-07T16:31:41.840Z,
+    __v: 0
+  },
+  {
+    _id: new ObjectId('693a8de7779edae5adc646e9'),
+    name: 'Sahil ',
+    email: 'magicsadmin55@gmail.com',
+    password: 'U2FsdGVkX18nEdrz5oWEXAbw0d7xXI3AqzxgvbKeAOM/svQGFR78kzCjrxthT7Lh94Xz4pmCp2clpGokTgFEZr4Sdps6JVU2wdlZCLjN7PG98g1dTYKij/8uAzcle//v9e2mUFkpOjHRPQUhxdSWauv9OwlkXlULJDFlcim8hiJ6yBslwaKvp9N2JT7a62K/',
+    _id: new ObjectId('668e60d6b291d22218f2e36f'),
+    name: 'Magiccare',
+    email: 'uday.magespider@gmail.com',
+    password: 'U2FsdGVkX18gxao6OqWiSAOdSoIcRZrRNZFntFuHM6nHL3hdG13y63S5kmXsLHddDaWTDD5wS0qa//YzrZIWA82gy0lpWPZIf/yM1RrEvG2Y/mR5QREH/V1jMW/FxlbmUf2Q9Or0JsQY3WHYdMLAb/vlns7oHd//7Ar+CO5rsnawi29slZ2DLFrs9YUBXbW0',
+    status: true,
+    createdBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    updatedBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    createdAt: 2024-07-10T10:22:14.824Z,
+    updatedAt: 2025-12-07T16:31:41.840Z,
+    __v: 0
+  },
+  {
+    _id: new ObjectId('693a8de7779edae5adc646e9'),
+    name: 'Sahil ',
+    email: 'magicsadmin55@gmail.com',
+    _id: new ObjectId('668e60d6b291d22218f2e36f'),
+    name: 'Magiccare',
+    email: 'uday.magespider@gmail.com',
+    password: 'U2FsdGVkX18gxao6OqWiSAOdSoIcRZrRNZFntFuHM6nHL3hdG13y63S5kmXsLHddDaWTDD5wS0qa//YzrZIWA82gy0lpWPZIf/yM1RrEvG2Y/mR5QREH/V1jMW/FxlbmUf2Q9Or0JsQY3WHYdMLAb/vlns7oHd//7Ar+CO5rsnawi29slZ2DLFrs9YUBXbW0',
+    status: true,
+    createdBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    updatedBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    createdAt: 2024-07-10T10:22:14.824Z,
+    updatedAt: 2025-12-07T16:31:41.840Z,
+    __v: 0
+  },
+  {
+    _id: new ObjectId('693a8de7779edae5adc646e9'),
+    _id: new ObjectId('668e60d6b291d22218f2e36f'),
+    name: 'Magiccare',
+    email: 'uday.magespider@gmail.com',
+    password: 'U2FsdGVkX18gxao6OqWiSAOdSoIcRZrRNZFntFuHM6nHL3hdG13y63S5kmXsLHddDaWTDD5wS0qa//YzrZIWA82gy0lpWPZIf/yM1RrEvG2Y/mR5QREH/V1jMW/FxlbmUf2Q9Or0JsQY3WHYdMLAb/vlns7oHd//7Ar+CO5rsnawi29slZ2DLFrs9YUBXbW0',
+    status: true,
+    createdBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    updatedBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    createdAt: 2024-07-10T10:22:14.824Z,
+    updatedAt: 2025-12-07T16:31:41.840Z,
+    name: 'Magiccare',
+    email: 'uday.magespider@gmail.com',
+    password: 'U2FsdGVkX18gxao6OqWiSAOdSoIcRZrRNZFntFuHM6nHL3hdG13y63S5kmXsLHddDaWTDD5wS0qa//YzrZIWA82gy0lpWPZIf/yM1RrEvG2Y/mR5QREH/V1jMW/FxlbmUf2Q9Or0JsQY3WHYdMLAb/vlns7oHd//7Ar+CO5rsnawi29slZ2DLFrs9YUBXbW0',
+    status: true,
+lns7oHd//7Ar+CO5rsnawi29slZ2DLFrs9YUBXbW0',
+    status: true,
+    status: true,
+    createdBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    updatedBy: new ObjectId('65e1085d934bfe34f038ad52'),
+    createdAt: 2024-07-10T10:22:14.824Z,
+    updatedAt: 2025-12-07T16:31:41.840Z,
+    __v: 0
+  },
+  {
+    _id: new ObjectId('693a8de7779edae5adc646e9'),
+    name: 'Sahil ',
+    email: 'magicsadmin55@gmail.com',
+    password: 'U2FsdGVkX18nEdrz5oWEXAbw0d7xXI3AqzxgvbKeAOM/svQGFR78kzCjrxthT7Lh94Xz4pmCp2clpGokTgFEZr4Sdps6JVU2wdlZCLjN7PG98g1dTYKij/8uAzcle//v9e2mUFkpOjHRPQUhxdSWauv9OwlkXlULJDFlcim8hiJ6yBslwaKvp9N2JT7a62K/',
+    status: true,
+    createdBy: new ObjectId('668e60d6b291d22218f2e36f'),
+    updatedBy: new ObjectId('668e60d6b291d22218f2e36f'),
+    createdAt: 2025-12-11T09:24:55.971Z,
+    updatedAt: 2025-12-11T09:24:55.971Z,
+    __v: 0
+  }
+]
+
+{
+  "success": true,
+  "users": [
+    {
+      "email": "swz.uday@gmail.com",
+      "password": "Scalelot304Cloud"
+    },
+    {
+      "email": "uday.magespider@gmail.com",
+      "password": "Scalelot304Cloud@"
+    },
+    {
+      "email": "uday.magespider@gmail.com",
+      "password": "Scalelot304Cloud@"
+    },
+    {
+      "email": "uday.magespider@gmail.com",
+      "password": "Scalelot304Cloud@"
+    },
+    {
+      "email": "uday.magespider@gmail.com",
+      "password": "Scalelot304Cloud@"
+    },
+    {
+      "email": "uday.magespider@gmail.com",
+      "password": "Scalelot304Cloud@"
+    },
+    {
+      "email": "uday.magespider@gmail.com",
+      "password": "Scalelot304Cloud@"
+    },
+    {
+      "email": "magicsadmin55@gmail.com",
+      "password": "Scalelot304Cloud@"
+    }
+  ]
+}
+ 

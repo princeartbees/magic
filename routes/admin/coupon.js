@@ -1,0 +1,15 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const multer = require('../../utilities/multer');
+const saveCouponCtrl = require('../../controllers/admin/coupon/save');
+const changeStatusCtrl = require('../../controllers/admin/coupon/change');
+const couponListCtrl = require('../../controllers/admin/coupon/list');
+const getonecouponCtrl = require('../../controllers/admin/coupon/getone');
+const bannreUploadCtrl = require('../../controllers/admin/coupon/bannerupload');
+router.post('/',helper.authenticateToken,couponListCtrl.withPagination);
+router.post('/save',helper.authenticateToken,saveCouponCtrl.saveCoupon);
+router.post('/change',helper.authenticateToken,changeStatusCtrl.changeStatus);
+router.post('/getone',helper.authenticateToken,getonecouponCtrl.getoneCtrl);
+router.post('/upload',helper.authenticateToken, multer.memoryUpload.single('file'),bannreUploadCtrl.bannreUpload);
+module.exports = router;

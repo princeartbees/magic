@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const saveCtrl = require('../../controllers/users/plan/save');
+const listCtrl = require('../../controllers/users/plan/list');
+const cancelCtrl = require('../../controllers/users/plan/cancel');
+router.post('/save', helper.authenticateToken, saveCtrl.saveplan);
+// router.post('/newsave', helper.authenticateToken, saveCtrl.newsaveplan);
+router.post('/', helper.authenticateToken, listCtrl.withpagination);
+router.post('/list', helper.authenticateToken, listCtrl.withoutpagination);
+router.post('/cancel', helper.authenticateToken, cancelCtrl.cancelplan);
+module.exports = router;

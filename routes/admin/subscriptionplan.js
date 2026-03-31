@@ -1,0 +1,14 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const multer = require('../../utilities/multer');
+const saveCtrl = require('../../controllers/admin/subscriptionplan/save');
+const getoneCtrl = require('../../controllers/admin/subscriptionplan/getone');
+const listCtrl = require('../../controllers/admin/subscriptionplan/list');
+const changeCtrl = require('../../controllers/admin/subscriptionplan/change');
+router.post('/list', helper.authenticateToken, listCtrl.withOutPagination);
+router.post('/', helper.authenticateToken, listCtrl.withPagination);
+router.post('/save', helper.authenticateToken, multer.memoryUpload.single('file'), saveCtrl.savesubscriptionplan);
+router.post('/getone', helper.authenticateToken, getoneCtrl.getoneplan);
+router.post('/change', helper.authenticateToken, changeCtrl.changeStatus);
+module.exports = router;

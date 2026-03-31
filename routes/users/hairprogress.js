@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const multer = require('../../utilities/multer');
+const listCtrl = require('../../controllers/users/hairprogress/list');
+const saveremoveCtrl = require('../../controllers/users/hairprogress/save');
+router.post('/', helper.authenticateToken, listCtrl.withpagination);
+router.get('/', helper.authenticateToken, listCtrl.withoutpagination);
+router.post('/save', helper.authenticateToken, multer.memoryUpload.single('file'), saveremoveCtrl.savehairprogressdetails);
+router.post('/remove', helper.authenticateToken, saveremoveCtrl.removehairprogressdetails);
+module.exports = router;

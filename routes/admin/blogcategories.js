@@ -1,0 +1,13 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const saveCtrl = require('../../controllers/admin/blogcategories/save');
+const getoneCtrl = require('../../controllers/admin/blogcategories/getone');
+const listCtrl = require('../../controllers/admin/blogcategories/list');
+const changeCtrl = require('../../controllers/admin/blogcategories/change');
+router.get('/',helper.authenticateToken,listCtrl.withOutPagination);
+router.post('/',helper.authenticateToken,listCtrl.withPagination);
+router.post('/save',helper.authenticateToken,saveCtrl.saveCategory);
+router.post('/getone',helper.authenticateToken,getoneCtrl.getoneblogCategory);
+router.post('/change',helper.authenticateToken,changeCtrl.changeblogcategory);
+module.exports = router;

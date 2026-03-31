@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const multer = require('../../utilities/multer');
+const saveReview = require('../../controllers/users/review/save');
+const listCtrl = require('../../controllers/users/review/list');
+router.post('/list', listCtrl.withOutpagination);
+router.post('/', listCtrl.withPagination);
+router.post('/save',helper.authenticateToken, multer.memoryUpload.array('files',5), saveReview.savereview);
+module.exports = router;

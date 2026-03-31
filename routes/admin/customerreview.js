@@ -1,0 +1,15 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const multer = require('../../utilities/multer');
+const saveCtrl = require('../../controllers/admin/customerreview/save');
+const getoneCtrl = require('../../controllers/admin/customerreview/getone');
+const listCtrl = require('../../controllers/admin/customerreview/list');
+const changeCtrl = require('../../controllers/admin/customerreview/change');
+const uploadCtrl = require('../../controllers/admin/customerreview/upload');
+router.post('/', helper.authenticateToken, listCtrl.withPagination);
+router.post('/save', helper.authenticateToken, saveCtrl.savereview);
+router.post('/upload', helper.authenticateToken, multer.memoryUpload.single('file'), uploadCtrl.uploadSingle);
+router.post('/getone', helper.authenticateToken, getoneCtrl.getreview);
+router.post('/change', helper.authenticateToken, changeCtrl.changestatus);
+module.exports = router;

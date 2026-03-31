@@ -1,0 +1,14 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const multer = require('../../utilities/multer');
+const saveCtrl = require('../../controllers/admin/gallary/save');
+const getoneCtrl = require('../../controllers/admin/gallary/getone');
+const listCtrl = require('../../controllers/admin/gallary/list');
+const changeCtrl = require('../../controllers/admin/gallary/change');
+router.post('/list',helper.authenticateToken,listCtrl.withOutPagination);
+router.post('/',helper.authenticateToken,listCtrl.withPagination);
+router.post('/save',helper.authenticateToken,multer.memoryUpload.single('file'),saveCtrl.saveGallaryData);
+router.post('/getone',helper.authenticateToken,getoneCtrl.getonegallary);
+router.post('/change',helper.authenticateToken,changeCtrl.changeStatus);
+module.exports = router;

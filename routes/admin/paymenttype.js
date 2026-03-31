@@ -1,0 +1,13 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const saveCtrl = require('../../controllers/admin/paymentCategory/save');
+const getoneCtrl = require('../../controllers/admin/paymentCategory/getone');
+const listCtrl = require('../../controllers/admin/paymentCategory/list');
+const changeCtrl = require('../../controllers/admin/paymentCategory/change');
+router.post('/list',helper.authenticateToken, listCtrl.withOutPagination);
+router.post('/',helper.authenticateToken, listCtrl.withPagination);
+router.post('/getone',helper.authenticateToken, getoneCtrl.getone);
+router.post('/save',helper.authenticateToken, saveCtrl.savePaymentCategory);
+router.post('/change',helper.authenticateToken, changeCtrl.change);
+module.exports = router;

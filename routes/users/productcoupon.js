@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const listCtrl = require('../../controllers/users/productcoupon/list');
+const applyCtrl = require('../../controllers/users/productcoupon/apply');
+const getoneCtrl = require('../../controllers/users/productcoupon/getone');
+router.post('/', helper.authenticateToken, helper.checkipcountry, listCtrl.withPagination);
+router.post('/list', helper.authenticateToken, helper.checkipcountry, listCtrl.withoutPagination);
+router.post('/apply', helper.authenticateToken, applyCtrl.applycoupon);
+router.post('/getone', helper.authenticateToken, helper.checkipcountry, getoneCtrl.getcouponfromvariant);
+module.exports = router;

@@ -1,0 +1,14 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const multer = require('../../utilities/multer');
+const saveCtrl = require('../../controllers/admin/blogs/save');
+const getoneCtrl = require('../../controllers/admin/blogs/getone');
+const listCtrl = require('../../controllers/admin/blogs/list');
+const changeCtrl = require('../../controllers/admin/blogs/change');
+router.post('/list',helper.authenticateToken,listCtrl.withOutPagination);
+router.post('/',helper.authenticateToken,listCtrl.withPagination);
+router.post('/save',helper.authenticateToken,multer.memoryUpload.single('file'),saveCtrl.saveBlogData);
+router.post('/getone',helper.authenticateToken,getoneCtrl.getoneblog);
+router.post('/change',helper.authenticateToken,changeCtrl.changeblogStatus);
+module.exports = router;

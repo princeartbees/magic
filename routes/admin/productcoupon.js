@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const saveCtrl = require('../../controllers/admin/productcoupon/save');
+const getoneCtrl = require('../../controllers/admin/productcoupon/getone');
+const listCtrl = require('../../controllers/admin/productcoupon/list');
+const changeCtrl = require('../../controllers/admin/productcoupon/change');
+router.post('/',helper.authenticateToken,listCtrl.withPagination);
+router.post('/save',helper.authenticateToken,saveCtrl.saveCoupon);
+router.post('/getone',helper.authenticateToken,getoneCtrl.getonecouponCtrl);
+router.post('/change',helper.authenticateToken,changeCtrl.changeStatus);
+module.exports = router;

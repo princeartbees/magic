@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const couponlistCtrl = require('../../controllers/users/coupon/list');
+const couponApplyCtrl = require('../../controllers/users/coupon/apply');
+// router.get('/',helper.checkipcountry,couponlistCtrl.withoutPagination);
+router.post('/list',helper.checkipcountry,couponlistCtrl.withoutPagination);
+router.post('/',helper.authenticateToken,couponlistCtrl.withPagination);
+router.post('/apply',helper.authenticateToken,couponApplyCtrl.couponApply);
+module.exports = router;

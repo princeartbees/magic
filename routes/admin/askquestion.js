@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const saveCtrl = require('../../controllers/admin/askquestion/save');
+const listCtrl = require('../../controllers/admin/askquestion/list');
+const removeCtrl = require('../../controllers/admin/askquestion/remove');
+router.post('/',helper.authenticateToken,listCtrl.withPagination);
+router.post('/save',helper.authenticateToken,saveCtrl.savequestion);
+router.post('/remove',helper.authenticateToken,removeCtrl.removequestion);
+module.exports = router;

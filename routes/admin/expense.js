@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const helper = require('../../utilities/helper');
+const multer = require('../../utilities/multer');
+const saveCtrl = require('../../controllers/admin/expense/save');
+const getoneCtrl = require('../../controllers/admin/expense/getone');
+const listCtrl = require('../../controllers/admin/expense/list');
+router.post('/',helper.authenticateToken,listCtrl.withPagination);
+router.post('/list',helper.authenticateToken,listCtrl.withOutPagination);
+router.post('/save',helper.authenticateToken,multer.memoryUpload.single('file'),saveCtrl.saveExpense);
+router.post('/getone',helper.authenticateToken,getoneCtrl.getoneexpense);
+module.exports = router;
