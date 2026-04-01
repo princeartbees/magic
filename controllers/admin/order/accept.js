@@ -14,7 +14,7 @@ const awsCloud = require('../../../utilities/aws');
 const helper = require('../../../utilities/helper');
 const async = require('async');
 const nodemailer = require('nodemailer');
-const puppeteer = require('puppeteer');
+const puppeteer = require('puppeteer-core');
 const PDFMerger = require('pdf-merger-js');
 const fs = require('fs');
 const axios = require('axios');
@@ -1947,9 +1947,8 @@ exports.acceptOrderwithshiprocket = async (req, res) => {
                                                                 </html>
                                                                 `;
                                                 const browser = await puppeteer.launch({
-                                                    headless: 'new',
+                                                    args: ['--no-sandbox', '--disable-setuid-sandbox'],
                                                     executablePath: '/usr/bin/chromium-browser',
-                                                    args: ["--no-sandbox"]
                                                 });
                                                 // server code end...
                                                 const page = await browser.newPage();

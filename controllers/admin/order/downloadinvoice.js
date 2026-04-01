@@ -14,7 +14,7 @@ const helper = require('../../../utilities/helper');
 const awsCloud = require('../../../utilities/aws');
 const QRcode = require('qrcode');
 const async = require('async');
-const puppeteer = require('puppeteer');
+const puppeteer = require('puppeteer-core');
 // import PDFMerger from 'pdf-merger-js';
 const PDFMerger = require('pdf-merger-js');
 const fs = require('fs');
@@ -570,9 +570,8 @@ exports.downloadinvoice = async (req, res) => {
                                                             </html>
                                                             `;
                                                             const browser = await puppeteer.launch({
-                                                                headless: 'new',
+                                                                args: ['--no-sandbox', '--disable-setuid-sandbox'],
                                                                 executablePath: '/usr/bin/chromium-browser',
-                                                                args: ["--no-sandbox"]
                                                             });
                                                             // server code end...
                                                             const page = await browser.newPage();
